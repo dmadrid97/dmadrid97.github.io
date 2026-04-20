@@ -1,0 +1,98 @@
+
+.header {
+  display: grid;
+  grid-template-columns: auto;
+  margin: auto;
+  margin-bottom: 10px;
+
+  width: 1000px; 
+  height: 120px;
+  border: 3px solid green;
+  padding: 0px;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}    nnnnnnnnnjoiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+.top{
+    display: flex;
+    justify-content: top;
+    align-items: top;
+    height: 100vh
+}
+
+.page {
+  display: grid;
+  grid-template-columns: auto;
+  margin: auto;
+
+  width: 1000px;
+  height: 1000px;
+  border: 3px solid red;
+  padding: 0px;
+}
+
+
+
+.twocol {
+  display: grid;
+  grid-template-columns: auto auto;
+  margin: auto;
+
+  width: 98%;
+  border: 3px solid orange;
+  padding: 0px;
+}
+
+.twocola {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  margin: auto;
+
+  width: 98%;
+  border: 3px solid orange;
+  padding: 0px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin-left: 2%;
+    margin-right: 2%;
+
+    border: 3px solid #73AD21;
+}
+
+.navlinks {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+
+    margin-left: 20%;
+    margin-right: 2%;
+ 
+}
+
+.intro {
+    margin-left: 2%;
+    margin-right: 2%;
+
+    border: 3px solid blue
+}
+
+p {
+    color: blue;
+    font-family: courier;
+}
+
+
+.footer {
+   position: static; 
+    bottom: 0;
+    width: 100%;
+    background-color: gray;
+    
+}
+
